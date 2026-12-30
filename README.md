@@ -11,7 +11,7 @@ TidyWren est un logiciel pour Windows destiné à la broderie, à la découpe et
 - Pour PC Windows 10 et 11, 64 bits
 - Voir et chercher, sans limite de durée
 - Sans compte, sans abonnement
-- Vos fichiers restent sur votre PC
+- Vos fichiers restent sur votre ordinateur
 
 **[Télécharger pour Windows](https://tanven.dev/tidywren/)** · [Voir toutes les fonctions](https://tanven.dev/tidywren/fonctions/) · [Machines et formats](https://tanven.dev/tidywren/machines/) · [Voir le prix](https://tanven.dev/tidywren/acheter/) · [Aide](https://tanven.dev/tidywren/questions/)
 
